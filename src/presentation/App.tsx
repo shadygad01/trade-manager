@@ -25,6 +25,7 @@ const AnalyticsPage = lazy(() => import("@presentation/pages/AnalyticsPage").the
 // ensures every other page's initial load never pays for it.
 const ImportPage = lazy(() => import("@presentation/pages/ImportPage").then((m) => ({ default: m.ImportPage })));
 const DataPage = lazy(() => import("@presentation/pages/DataPage").then((m) => ({ default: m.DataPage })));
+const DepositPlannerPage = lazy(() => import("@presentation/pages/DepositPlannerPage").then((m) => ({ default: m.DepositPlannerPage })));
 
 // import.meta.env.BASE_URL mirrors vite.config.ts's `base: "/trade-manager/"`;
 // wouter needs it without the trailing slash.
@@ -102,6 +103,7 @@ function AppShell() {
               <Route path="/portfolios/:id/journal" component={JournalPage} />
               <Route path="/portfolios/:id/analytics" component={AnalyticsPage} />
               <Route path="/import" component={ImportPage} />
+              <Route path="/plan" component={DepositPlannerPage} />
               <Route path="/data" component={DataPage} />
               {DiagnosticsPage ? <Route path="/diagnostics" component={DiagnosticsPage} /> : null}
               <Route>
