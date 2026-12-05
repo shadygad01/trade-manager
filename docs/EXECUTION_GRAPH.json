@@ -16,6 +16,10 @@
   ],
   "sharedHelperFiles": [
     {
+      "path": "src/application/services/depositPlanner.ts",
+      "note": "Pure buy-only deposit allocation math used only by DepositPlannerPage. Reads no ledger state and writes none, so it is outside every fact-pipeline node."
+    },
+    {
       "path": "src/application/services/duplicateDetection.ts",
       "note": "timesConflict/parseTimeToMinutes — imported by fact-store-writes, verification-engine, reconciliation, trade-service, ledger-projection, ledger-rebuild, evidence-graph, and ImportPage directly. Too widely shared to attribute to one node without misrepresenting the others' real dependency on it."
     },
