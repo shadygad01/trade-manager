@@ -11,6 +11,7 @@ import {
   ChevronDown,
   Database,
   Languages,
+  Wallet,
 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { repos } from "@presentation/lib/data";
@@ -104,6 +105,16 @@ export function Sidebar({ open, onNavigate }: { open: boolean; onNavigate: () =>
         >
           <Briefcase size={16} />
           {t("sidebar.portfolios")}
+        </Link>
+        <Link
+          href="/plan"
+          onClick={onNavigate}
+          className={`mt-1 flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors ${
+            location.startsWith("/plan") ? "border border-blue-400/15 bg-blue-400/[.10] text-blue-100 shadow-[inset_3px_0_0_#4f8cff]" : "border border-transparent text-slate-400 hover:bg-white/[.04] hover:text-slate-100"
+          }`}
+        >
+          <Wallet size={16} />
+          {t("sidebar.planner")}
         </Link>
         <Link
           href="/data"
