@@ -30,6 +30,7 @@ const SECTOR_BY_TICKER: Readonly<Record<string, string>> = {
   EMFD: "Real Estate",
   ORAS: "Construction & Engineering",
   ARCC: "Building Materials",
+  IRON: "Iron & Steel",
   ORHD: "Real Estate",
   SUGR: "Food & Beverage",
   MASR: "Real Estate",
