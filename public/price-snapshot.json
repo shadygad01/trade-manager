@@ -1,162 +1,162 @@
 {
-  "asOf": "2026-12-17T13:58:39.221Z",
+  "asOf": "2026-12-20T13:02:36.261Z",
   "prices": {
-    "COMI": 126.47,
-    "HRHO": 24.88,
-    "TMGH": 83.8,
-    "SWDY": 111,
-    "EAST": 33.11,
-    "ETEL": 143,
-    "ABUK": 68.9,
-    "AMOC": 10.5,
-    "ORWE": 22.8,
-    "EFIH": 23.85,
-    "CIEB": 22.8,
-    "ADIB": 46.25,
-    "SKPC": 14.42,
-    "MFPC": 35.17,
-    "ISPH": 9.21,
-    "PHAR": 93.16,
-    "CSAG": 33.47,
-    "JUFO": 19.85,
-    "EMFD": 12,
-    "ORAS": 705,
-    "ARCC": 59.24,
-    "ORHD": 10,
-    "SUGR": 51.25,
-    "MASR": 5.86,
-    "RMDA": 4.8,
-    "FIRE": 3.99
+    "COMI": 125.5,
+    "HRHO": 25.08,
+    "TMGH": 85.5,
+    "SWDY": 112.94,
+    "EAST": 33.29,
+    "ETEL": 145.51,
+    "ABUK": 69.59,
+    "AMOC": 10.72,
+    "ORWE": 22.9,
+    "EFIH": 24.02,
+    "CIEB": 23.28,
+    "ADIB": 46,
+    "SKPC": 14.6,
+    "MFPC": 35.61,
+    "ISPH": 9.32,
+    "PHAR": 94.69,
+    "CSAG": 33.94,
+    "JUFO": 20,
+    "EMFD": 12.2,
+    "ORAS": 712,
+    "ARCC": 59.81,
+    "ORHD": 10.2,
+    "SUGR": 52.8,
+    "MASR": 5.97,
+    "RMDA": 4.86,
+    "FIRE": 3.94
   },
   "quotes": {
     "COMI": {
-      "price": 126.47,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 125.5,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "HRHO": {
-      "price": 24.88,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 25.08,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "TMGH": {
-      "price": 83.8,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 85.5,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "SWDY": {
-      "price": 111,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 112.94,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "EAST": {
-      "price": 33.11,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 33.29,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ETEL": {
-      "price": 143,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 145.51,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ABUK": {
-      "price": 68.9,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 69.59,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "AMOC": {
-      "price": 10.5,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 10.72,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORWE": {
-      "price": 22.8,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 22.9,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "EFIH": {
-      "price": 23.85,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 24.02,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "CIEB": {
-      "price": 22.8,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 23.28,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ADIB": {
-      "price": 46.25,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 46,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "SKPC": {
-      "price": 14.42,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 14.6,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "MFPC": {
-      "price": 35.17,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 35.61,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ISPH": {
-      "price": 9.21,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 9.32,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "PHAR": {
-      "price": 93.16,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 94.69,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "CSAG": {
-      "price": 33.47,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 33.94,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "JUFO": {
-      "price": 19.85,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 20,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "EMFD": {
-      "price": 12,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 12.2,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORAS": {
-      "price": 705,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 712,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ARCC": {
-      "price": 59.24,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 59.81,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORHD": {
-      "price": 10,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 10.2,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "SUGR": {
-      "price": 51.25,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 52.8,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "MASR": {
-      "price": 5.86,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 5.97,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "RMDA": {
-      "price": 4.8,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 4.86,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
     "FIRE": {
-      "price": 3.99,
-      "quotedAt": "2026-12-17T08:00:00.000Z",
+      "price": 3.94,
+      "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     }
   }
