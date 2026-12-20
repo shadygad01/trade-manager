@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T13:02:36.261Z",
+  "asOf": "2026-12-20T17:53:08.127Z",
   "prices": {
     "COMI": 125.5,
     "HRHO": 25.08,
@@ -10,7 +10,7 @@
     "ABUK": 69.59,
     "AMOC": 10.72,
     "ORWE": 22.9,
-    "EFIH": 24.02,
+    "EFIH": 24.14,
     "CIEB": 23.28,
     "ADIB": 46,
     "SKPC": 14.6,
@@ -26,7 +26,7 @@
     "SUGR": 52.8,
     "MASR": 5.97,
     "RMDA": 4.86,
-    "FIRE": 3.94
+    "FIRE": 3.96
   },
   "quotes": {
     "COMI": {
@@ -75,7 +75,7 @@
       "source": "tradingview"
     },
     "EFIH": {
-      "price": 24.02,
+      "price": 24.14,
       "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     },
@@ -155,7 +155,7 @@
       "source": "tradingview"
     },
     "FIRE": {
-      "price": 3.94,
+      "price": 3.96,
       "quotedAt": "2026-12-20T08:00:00.000Z",
       "source": "tradingview"
     }
