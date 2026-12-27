@@ -1,162 +1,162 @@
 {
-  "asOf": "2026-12-24T14:38:46.061Z",
+  "asOf": "2026-12-27T14:14:22.702Z",
   "prices": {
-    "COMI": 127.75,
-    "HRHO": 25.51,
-    "TMGH": 85.05,
-    "SWDY": 110.99,
-    "EAST": 33,
-    "ETEL": 144.85,
-    "ABUK": 71.01,
-    "AMOC": 11,
-    "ORWE": 23.26,
-    "EFIH": 24.04,
-    "CIEB": 22.99,
-    "ADIB": 45.76,
-    "SKPC": 14.5,
-    "MFPC": 36.29,
-    "ISPH": 9.49,
-    "PHAR": 94.78,
-    "CSAG": 34.98,
-    "JUFO": 20.21,
-    "EMFD": 11.95,
-    "ORAS": 729.32,
-    "ARCC": 55,
-    "ORHD": 10.23,
-    "SUGR": 58.5,
-    "MASR": 6.11,
+    "COMI": 127.61,
+    "HRHO": 25,
+    "TMGH": 85.8,
+    "SWDY": 111,
+    "EAST": 32.38,
+    "ETEL": 143.02,
+    "ABUK": 70.15,
+    "AMOC": 11.27,
+    "ORWE": 23.32,
+    "EFIH": 24.49,
+    "CIEB": 22.91,
+    "ADIB": 45.68,
+    "SKPC": 14.7,
+    "MFPC": 35.93,
+    "ISPH": 9.61,
+    "PHAR": 94.4,
+    "CSAG": 34.64,
+    "JUFO": 20.8,
+    "EMFD": 11.92,
+    "ORAS": 738,
+    "ARCC": 54.84,
+    "ORHD": 10.2,
+    "SUGR": 57.07,
+    "MASR": 6.1,
     "RMDA": 4.95,
-    "FIRE": 3.87
+    "FIRE": 3.92
   },
   "quotes": {
     "COMI": {
-      "price": 127.75,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 127.61,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "HRHO": {
-      "price": 25.51,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 25,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "TMGH": {
-      "price": 85.05,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 85.8,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "SWDY": {
-      "price": 110.99,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 111,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "EAST": {
-      "price": 33,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 32.38,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ETEL": {
-      "price": 144.85,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 143.02,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ABUK": {
-      "price": 71.01,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 70.15,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "AMOC": {
-      "price": 11,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 11.27,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORWE": {
-      "price": 23.26,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 23.32,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "EFIH": {
-      "price": 24.04,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 24.49,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "CIEB": {
-      "price": 22.99,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 22.91,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ADIB": {
-      "price": 45.76,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 45.68,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "SKPC": {
-      "price": 14.5,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 14.7,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "MFPC": {
-      "price": 36.29,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 35.93,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ISPH": {
-      "price": 9.49,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 9.61,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "PHAR": {
-      "price": 94.78,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 94.4,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "CSAG": {
-      "price": 34.98,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 34.64,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "JUFO": {
-      "price": 20.21,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 20.8,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "EMFD": {
-      "price": 11.95,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 11.92,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORAS": {
-      "price": 729.32,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 738,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ARCC": {
-      "price": 55,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 54.84,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "ORHD": {
-      "price": 10.23,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 10.2,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "SUGR": {
-      "price": 58.5,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 57.07,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "MASR": {
-      "price": 6.11,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 6.1,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "RMDA": {
       "price": 4.95,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     },
     "FIRE": {
-      "price": 3.87,
-      "quotedAt": "2026-12-24T08:00:00.000Z",
+      "price": 3.92,
+      "quotedAt": "2026-12-27T08:00:00.000Z",
       "source": "tradingview"
     }
   }
